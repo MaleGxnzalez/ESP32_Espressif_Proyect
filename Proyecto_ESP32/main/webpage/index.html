@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8"/>
+		<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+		<meta name="apple-mobile-web-app-capable" content="yes" />
+		<script src='jquery-3.3.1.min.js'></script>
+		<link rel="stylesheet" href="app.css">
+		<script async src="app.js"></script>
+		<title>ESP32 Udemy Course</title>
+	</head>
+	<body>
+	<header>
+		<h1>ESP32 Proyecto Girly</h1>
+	</header>
+		
+	<div id="OTA">
+	<h2>ESP32 Actualizacion de Firmware</h2>
+		<label id="latest_firmware_label">Latest Firmware: </label>
+		<div id="latest_firmware"></div> 
+		<input type="file" id="selected_file" accept=".bin" style="display: none;" onchange="getFileInfo()" />
+		<div class="buttons">
+			<input type="button" value="Select File" onclick="document.getElementById('selected_file').click();" />
+			<input type="button" value="Update Firmware" onclick="updateFirmware()" />
+		</div>
+		<h4 id="file_info"></h4>	
+		<h4 id="ota_update_status"></h4>
+	</div>
+
+	<div id="WiFiConnect">
+		<h2>ESP32 Conectar a Wifi</h2>
+		<section>
+			<input id="connect_ssid" type="text" maxlength="32" placeholder="SSID" value="">
+			<input id="connect_pass" type="password" maxlength="64" placeholder="Password" value="">
+			<input type="checkbox" onclick="showPassword()">Show Password
+		</section>
+		<div class="buttons">
+			<input id="connect_wifi" type="button" value="Connect" />
+			
+		</div>
+		<div id="wifi_connect_credentials_errors"></div>
+		<h4 id="wifi_connect_status"></h4>
+	</div>
+
+	<div id="DHT22Sensor">
+		<h2>Lectura de temperatura</h2>
+		<label for="temperature_reading">Temperature: </label>
+		<div id="temperature_reading"></div> 
+	</div>
+
+
+
+	<div id="rgbControl">
+		<h2>Control RGB LED</h2>
+	
+		<label for="red_range">Rojo:</label>
+		<input type="range" id="red_range" min="0" max="255" value="0">
+		<br>
+		<label for="green_range">Verde:</label>
+		<input type="range" id="green_range" min="0" max="255" value="0">
+		<br>
+		<label for="blue_range">Azul:</label>
+		<input type="range" id="blue_range" min="0" max="255" value="0">
+		<br>
+		<button onclick="setRGB()">Aplicar Color</button>
+	</div>
+
+	<div id="buzzerControl">
+		<h2>Control de Intensidad del Buzzer</h2>
+	
+		<!-- Control deslizante para la intensidad del buzzer -->
+		<label for="buzzer_range">Intensidad del Buzzer:</label>
+		<input type="range" id="buzzer_intensity_range" min="0" max="255" value="0">
+		<br>
+		<button onclick="setBuzzerIntensity()">Aplicar Intensidad</button>
+	
+		<br><br>
+	
+		<!-- Cuadro de texto para el límite de activación -->
+		<label for="buzzer_limit">Límite de activación del Buzzer (°C):</label>
+		<input type="text" id="buzzer_limit" placeholder="Ingrese el límite de temperatura">
+		<br>
+		<button onclick="saveBuzzerLimit()">Guardar Límite</button>
+	</div>
+	
+
+	<!-- Control para establecer rangos de color según la temperatura -->
+	<div id="rgbRangeControl">
+	    <h3>Configurar Rangos de LED RGB Según Temperatura</h3>
+
+	    <!-- Text boxes para los valores mínimos y máximos de R, G, B -->
+	    <div>
+	        <label for="red_min">Rojo Min:</label>
+	        <input type="text" id="red_min" placeholder="0">
+	        <label for="red_max">Rojo Max:</label>
+	        <input type="text" id="red_max" placeholder="0">
+	        <br>
+
+	        <label for="green_min">Verde Min:</label>
+	        <input type="text" id="green_min" placeholder="0">
+	        <label for="green_max">Verde Max:</label>
+	        <input type="text" id="green_max" placeholder="0">
+	        <br>
+
+	        <label for="blue_min">Azul Min:</label>
+	        <input type="text" id="blue_min" placeholder="0">
+	        <label for="blue_max">Azul Max:</label>
+	        <input type="text" id="blue_max" placeholder="0">
+	        <br>
+
+
+	        <!-- Botón para enviar los datos -->
+	        <button onclick="setRgbRange()">Guardar Rangos</button>
+	    </div>
+	</div>
+
+    <div id="pwmControl">
+    <h2>Control de Ventilador</h2>
+    
+    <label for="fan_temp_min">Límite Mínimo de Temperatura (°C):</label>
+    <input type="text" id="fan_temp_min" placeholder="Ingrese temperatura mínima"> <!-- Text box para límite mínimo de temperatura -->
+    <br>
+    
+    <label for="fan_temp_max">Límite Máximo de Temperatura (°C):</label>
+    <input type="text" id="fan_temp_max" placeholder="Ingrese temperatura máxima"> <!-- Text box para límite máximo de temperatura -->
+    <br>
+    
+    <button onclick="setFanPwm()">Aplicar Límite de Temperatura</button>
+    </div>
+
+	<!-- Nueva sección para mostrar el valor de PWM del ventilador -->
+	<div id="pwmDisplay">
+		<h2>Valor Actual de PWM del Ventilador</h2>
+		<label for="fan_pwm_value">PWM Actual:</label>
+		<div id="fan_pwm_value">0 / 255</div> <!-- Aquí se mostrará el valor actual de PWM (0-255) -->
+	</div>	
+	<div id="defaultControl">
+		<br>
+		<button onclick="saveDefault()">Guardar como Default</button>
+	</div>
+
+	</body>
+</html>

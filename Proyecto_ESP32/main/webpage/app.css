@@ -1,0 +1,182 @@
+body {
+    background-color: #91cce0;
+    font-family: "Comic Sans MS", HelveticaNeueRegular, HelveticaNeue-Regular, "Helvetica Neue Regular", HelveticaNeue, "Helvetica Neue", Helvetica, Arial;
+    color: #0272B7;
+}
+
+/* Estilos para cambiar el color del botón dependiendo del estado del LED */
+.led-on {
+    background-color: green;
+}
+
+.led-off {
+    background-color: red;
+}
+
+h1 {
+    display: block;
+    text-align: center;
+    margin: 0;
+    padding: 10px;
+    font-size: 1.7em;
+    color: #ee7494;
+}
+
+h2 {
+	font-size: 1.4em;
+    color: #8e0890;
+}
+
+h3 {
+	font-size: 1.2em;
+    color: #b81096;
+}
+
+h4 {
+	font-size: 1em;
+    color: #8b06af;
+}
+
+.gr {
+	color: green;
+}
+.rd {
+	color: red;
+}
+
+#latest_firmware, #latest_firmware_label {
+	display:inline;
+}
+
+#latest_firmware {
+	color: #640a76;
+}
+
+#temperature_reading {
+	display:inline;
+	color: #4e115d;
+}
+
+#humidity_reading {
+	display:inline;
+	color: #69055f;
+}
+
+/* Estilos del control de intensidad del buzzer */
+#buzzerControl {
+    margin: 20px 0;
+    background-color: #f7f3f4;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+#buzzerControl label {
+    font-size: 1.1em;
+    color: #0272B7;
+}
+
+#buzzerControl input[type="text"] {
+    width: 50px;
+    padding: 5px;
+    margin-left: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+#buzzerControl button {
+    margin-top: 10px;
+    background-color: #ffb6c1; /* Rosado claro */
+    border-radius: 8px;
+    padding: 8px 12px;
+    cursor: pointer;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+#buzzerControl button:hover {
+    background-color: #ff8fa7;
+}
+
+/* Estilo para el botón Guardar como Default */
+#defaultControl button {
+    font-size: 14px;
+    padding: 10px 20px;
+    margin-top: 20px;
+    color: #fff;
+    background-color: #4CAF50; /* Verde */
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: 2px 2px 3px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s ease;
+}
+
+#defaultControl button:hover {
+    background-color: #45a049; /* Un verde más oscuro al pasar el cursor */
+}
+
+#defaultControl button:active {
+    background-color: #3e8e41;
+    box-shadow: inset 2px 2px 3px rgba(0, 0, 0, 0.2); /* Efecto presionado */
+}
+
+#defaultControl button:focus {
+    outline: none;
+}
+
+
+.buttons {
+    padding: 5px;
+}
+
+/* Cambié el color de fondo del botón a rosado claro */
+input[type="button"], button {
+	font-size: 12px;
+	border: 0;
+    line-height: 2;
+    padding: 0 5px;
+    text-align: center;
+    color: #ffffff;
+    text-shadow: 1px 1px 1px #000;
+    border-radius: 10px;
+    background-color: #ffb6c1; /* Rosado claro */
+    background-image: linear-gradient(to top left,
+                                      rgba(255, 182, 193, .7),
+                                      rgba(255, 182, 193, .7) 30%,
+                                      rgba(255, 182, 193, 0));
+    box-shadow: inset 2px 2px 3px rgba(255, 255, 255, .6),
+                inset -2px -2px 3px rgba(0, 0, 0, .6);
+}
+
+input[type="button"]:hover, button:hover {
+    background-color: #ff8fa7; /* Un tono más oscuro de rosado claro */
+}
+
+input[type="button"]:active, button:active {
+    box-shadow: inset -2px -2px 3px rgba(255, 255, 255, .6),
+                inset 2px 2px 3px rgba(0, 0, 0, .6);
+}
+
+/* Estilo para los text boxes */
+input[type="text"] {
+    font-size: 12px;
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    box-shadow: inset 1px 1px 3px rgba(0, 0, 0, .1);
+    margin: 5px 0;
+}
+
+/* Opcional: Ajustes de ancho para los inputs de rango RGB */
+input[type="range"] {
+    width: 100%;
+    margin: 5px 0;
+}
+
+
+
+
+
+
+
+

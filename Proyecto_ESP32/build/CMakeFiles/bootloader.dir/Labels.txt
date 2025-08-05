@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+C:/ESPRE/Proyecto_completo/build/CMakeFiles/bootloader
+C:/ESPRE/Proyecto_completo/build/CMakeFiles/bootloader.rule
+C:/ESPRE/Proyecto_completo/build/CMakeFiles/bootloader-complete.rule
+C:/ESPRE/Proyecto_completo/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+C:/ESPRE/Proyecto_completo/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+C:/ESPRE/Proyecto_completo/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+C:/ESPRE/Proyecto_completo/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+C:/ESPRE/Proyecto_completo/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+C:/ESPRE/Proyecto_completo/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+C:/ESPRE/Proyecto_completo/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule
